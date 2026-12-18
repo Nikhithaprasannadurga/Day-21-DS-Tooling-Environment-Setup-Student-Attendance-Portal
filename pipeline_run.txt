@@ -1,0 +1,42 @@
+STUDENT ATTENDANCE PORTAL - COMPLETE
+{
+  "records": 45000,
+  "unique_students": 5997,
+  "status_counts": {
+    "Present": 39598,
+    "Late": 3007,
+    "Absent": 2395
+  },
+  "overall_attendance_rate_pct": 94.68,
+  "scaled_feature_shape": [
+    5997,
+    4
+  ],
+  "scipy_descriptive_statistics": {
+    "nobs": 5997,
+    "mean": 94.67607136901785,
+    "variance": 79.35748983346465,
+    "min": 0.0,
+    "max": 100.0
+  }
+}
+
+BENCHMARK
+{
+  "records": 45000,
+  "repeats": 3,
+  "median_generation_seconds": 0.032376,
+  "median_validation_analysis_seconds": 0.825921,
+  "median_total_seconds": 0.858297,
+  "note": "In-memory only; excludes package installation, disk I/O and browser rendering."
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

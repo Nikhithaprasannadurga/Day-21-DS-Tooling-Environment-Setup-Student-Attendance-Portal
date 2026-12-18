@@ -1,0 +1,21 @@
+{
+  "records": 45000,
+  "unique_students": 5997,
+  "status_counts": {
+    "Present": 39598,
+    "Late": 3007,
+    "Absent": 2395
+  },
+  "overall_attendance_rate_pct": 94.68,
+  "scaled_feature_shape": [
+    5997,
+    4
+  ],
+  "scipy_descriptive_statistics": {
+    "nobs": 5997,
+    "mean": 94.67607136901785,
+    "variance": 79.35748983346465,
+    "min": 0.0,
+    "max": 100.0
+  }
+}

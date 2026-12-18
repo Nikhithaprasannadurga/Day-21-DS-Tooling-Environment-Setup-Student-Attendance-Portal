@@ -1,0 +1,8 @@
+{
+  "records": 45000,
+  "repeats": 3,
+  "median_generation_seconds": 0.052016,
+  "median_validation_analysis_seconds": 2.229145,
+  "median_total_seconds": 2.281161,
+  "note": "In-memory only; excludes package installation, disk I/O and browser rendering."
+}
